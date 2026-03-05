@@ -14,7 +14,7 @@
     "moment": "2.24.0",
     "ramda": "0.26.1",
     "lodash.debounce": "4.0.8",
-    "immutable": "4.0.0-rc.12",
+    "immutable": "4.3.8",
     "mobx": "5.9.4",
     "execa": "1.0.0",
     "inotify": "1.4.6",
